@@ -1,0 +1,148 @@
+2026-12-19 01:05:43 | INFO | ETL pipeline started
+2026-12-19 01:05:43 | INFO | Starting extract/load_raw.py
+2026-12-19 01:05:43 | INFO | Completed extract/load_raw.py
+2026-12-19 01:05:43 | INFO | Starting transform/load_staging.py
+2026-12-19 01:05:43 | INFO | Completed transform/load_staging.py
+2026-12-19 01:05:43 | INFO | Starting transform/load_marts.py
+2026-12-19 01:05:43 | INFO | Completed transform/load_marts.py
+2026-12-19 01:05:43 | INFO | ETL pipeline completed successfully
+2026-12-19 01:06:38 | INFO | ETL pipeline started
+2026-12-19 01:06:38 | INFO | Starting extract/load_raw.py
+2026-12-19 01:06:39 | INFO | Completed extract/load_raw.py
+2026-12-19 01:06:39 | INFO | Starting transform/nonexistent.py
+2026-12-19 01:06:39 | ERROR | ETL pipeline failed
+Traceback (most recent call last):
+  File "/home/vorplakx/Projects/DE_brief/main.py", line 38, in main
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        [sys.executable, str(PROJECT_ROOT / script)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        check=True,
+        ^^^^^^^^^^^
+        cwd=PROJECT_ROOT,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/vorplakx/Projects/DE_brief/.venv/bin/python', '/home/vorplakx/Projects/DE_brief/transform/nonexistent.py']' returned non-zero exit status 2.
+2026-12-19 01:43:01 | INFO | ETL pipeline started
+2026-12-19 01:43:01 | INFO | Starting extract/load_raw.py
+2026-12-19 01:43:01 | INFO | Completed extract/load_raw.py
+2026-12-19 01:43:01 | INFO | Starting transform/load_staging.py
+2026-12-19 01:43:01 | INFO | Completed transform/load_staging.py
+2026-12-19 01:43:01 | INFO | Starting transform/load_marts.py
+2026-12-19 01:43:01 | INFO | Completed transform/load_marts.py
+2026-12-19 01:43:01 | INFO | Starting validate/validate_data.py
+2026-12-19 01:43:01 | INFO | Completed validate/validate_data.py
+2026-12-19 01:43:01 | INFO | ETL pipeline completed successfully
+2026-12-21 15:25:03 | INFO | ETL pipeline started
+2026-12-21 15:25:03 | INFO | Starting extract/load_raw.py
+2026-12-21 15:25:03 | INFO | Completed extract/load_raw.py
+2026-12-21 15:25:03 | INFO | Starting transform/load_staging.py
+2026-12-21 15:25:03 | INFO | Completed transform/load_staging.py
+2026-12-21 15:25:03 | INFO | Starting transform/load_marts.py
+2026-12-21 15:25:03 | INFO | Completed transform/load_marts.py
+2026-12-21 15:25:03 | INFO | Starting validate/validate_data.py
+2026-12-21 15:25:03 | INFO | Completed validate/validate_data.py
+2026-12-21 15:25:03 | INFO | ETL pipeline completed successfully
+2026-12-21 15:29:31 | INFO | ETL pipeline started
+2026-12-21 15:29:31 | INFO | Starting extract/load_raw.py
+2026-12-21 15:29:31 | INFO | Completed extract/load_raw.py
+2026-12-21 15:29:31 | INFO | Starting transform/load_staging.py
+2026-12-21 15:29:31 | INFO | Completed transform/load_staging.py
+2026-12-21 15:29:31 | INFO | Starting transform/load_marts.py
+2026-12-21 15:29:31 | ERROR | ETL pipeline failed
+Traceback (most recent call last):
+  File "/home/vorplakx/Projects/DE_brief/main.py", line 39, in main
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        [sys.executable, str(PROJECT_ROOT / script)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        check=True,
+        ^^^^^^^^^^^
+        cwd=PROJECT_ROOT,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/vorplakx/Projects/DE_brief/.venv/bin/python', '/home/vorplakx/Projects/DE_brief/transform/load_marts.py']' returned non-zero exit status 1.
+2026-12-21 15:30:18 | INFO | ETL pipeline started
+2026-12-21 15:30:18 | INFO | Starting extract/load_raw.py
+2026-12-21 15:30:18 | INFO | Completed extract/load_raw.py
+2026-12-21 15:30:18 | INFO | Starting transform/load_staging.py
+2026-12-21 15:30:18 | INFO | Completed transform/load_staging.py
+2026-12-21 15:30:18 | INFO | Starting transform/load_marts.py
+2026-12-21 15:30:19 | ERROR | ETL pipeline failed
+Traceback (most recent call last):
+  File "/home/vorplakx/Projects/DE_brief/main.py", line 39, in main
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        [sys.executable, str(PROJECT_ROOT / script)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        check=True,
+        ^^^^^^^^^^^
+        cwd=PROJECT_ROOT,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/vorplakx/Projects/DE_brief/.venv/bin/python', '/home/vorplakx/Projects/DE_brief/transform/load_marts.py']' returned non-zero exit status 1.
+2026-12-21 15:31:11 | INFO | ETL pipeline started
+2026-12-21 15:31:11 | INFO | Starting extract/load_raw.py
+2026-12-21 15:31:11 | INFO | Completed extract/load_raw.py
+2026-12-21 15:31:11 | INFO | Starting transform/load_staging.py
+2026-12-21 15:31:12 | INFO | Completed transform/load_staging.py
+2026-12-21 15:31:12 | INFO | Starting transform/load_marts.py
+2026-12-21 15:31:12 | INFO | Completed transform/load_marts.py
+2026-12-21 15:31:12 | INFO | Starting validate/validate_data.py
+2026-12-21 15:31:12 | INFO | Completed validate/validate_data.py
+2026-12-21 15:31:12 | INFO | ETL pipeline completed successfully
+2026-12-21 15:38:43 | INFO | ETL pipeline started
+2026-12-21 15:38:43 | INFO | Starting extract/load_raw.py
+2026-12-21 15:38:43 | INFO | Completed extract/load_raw.py
+2026-12-21 15:38:43 | INFO | Starting transform/load_staging.py
+2026-12-21 15:38:43 | INFO | Completed transform/load_staging.py
+2026-12-21 15:38:43 | INFO | Starting transform/load_marts.py
+2026-12-21 15:38:44 | ERROR | ETL pipeline failed
+Traceback (most recent call last):
+  File "/home/vorplakx/Projects/DE_brief/main.py", line 39, in main
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        [sys.executable, str(PROJECT_ROOT / script)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        check=True,
+        ^^^^^^^^^^^
+        cwd=PROJECT_ROOT,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/vorplakx/Projects/DE_brief/.venv/bin/python', '/home/vorplakx/Projects/DE_brief/transform/load_marts.py']' returned non-zero exit status 1.
+2026-12-21 15:41:00 | INFO | ETL pipeline started
+2026-12-21 15:41:00 | INFO | Starting extract/load_raw.py
+2026-12-21 15:41:01 | INFO | Completed extract/load_raw.py
+2026-12-21 15:41:01 | INFO | Starting transform/load_staging.py
+2026-12-21 15:41:01 | INFO | Completed transform/load_staging.py
+2026-12-21 15:41:01 | INFO | Starting transform/load_marts.py
+2026-12-21 15:41:01 | INFO | Completed transform/load_marts.py
+2026-12-21 15:41:01 | INFO | Starting validate/validate_data.py
+2026-12-21 15:41:01 | INFO | Completed validate/validate_data.py
+2026-12-21 15:41:01 | INFO | ETL pipeline completed successfully
+2026-12-22 08:35:14 | INFO | ETL pipeline started
+2026-12-22 08:35:14 | INFO | Starting extract/load_raw.py
+2026-12-22 08:35:14 | INFO | Completed extract/load_raw.py
+2026-12-22 08:35:14 | INFO | Starting transform/load_staging.py
+2026-12-22 08:35:15 | INFO | Completed transform/load_staging.py
+2026-12-22 08:35:15 | INFO | Starting transform/load_marts.py
+2026-12-22 08:35:15 | INFO | Completed transform/load_marts.py
+2026-12-22 08:35:15 | INFO | Starting validate/validate_data.py
+2026-12-22 08:35:15 | INFO | Completed validate/validate_data.py
+2026-12-22 08:35:15 | INFO | ETL pipeline completed successfully
